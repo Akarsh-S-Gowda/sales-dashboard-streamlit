@@ -1,0 +1,11 @@
+# Ignore the virtual environment folder
+.venv/
+venv/
+env/
+
+# Ignore Python cache files (generated automatically when you run code)
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store

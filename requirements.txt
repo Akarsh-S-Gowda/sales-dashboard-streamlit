@@ -1,0 +1,4 @@
+streamlit>=1.20
+pandas>=1.4
+plotly>=5.0
+openpyxl  # for xlsx support
